@@ -3,7 +3,7 @@
 
 - 🌱 I’m currently learning **Swift and Java.**
 
-- 👨‍💻 2024 Goals: **Reaching advanced level in Swift**
+- 👨‍💻 2026 Goals: **Reaching advanced level in Swift**
 
 - ⚡ Fun fact: **I love to travel and coding**
 
