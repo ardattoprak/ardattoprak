@@ -1,6 +1,6 @@
 # Hi, I'm Arda 👋
 
-I'm an Associate Mobile Integration Manager at Insider One. I help partners' developers integrate our iOS and Android SDKs. Outside of work, I build iOS apps with Swift and SwiftUI, from the first idea to a working product.
+I'm an Assoc. Mobile Integration Manager at Insider One. I help partners' developers integrate our iOS and Android SDKs. Outside of work, I build iOS apps with Swift and SwiftUI, from the first idea to a working product.
 
 ### 🥇 First place at three mobile hackathons, with my teammates
 
